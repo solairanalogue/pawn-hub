@@ -1,0 +1,7 @@
+chess>=1.10
+numpy
+pillow
+mss
+pyobjc-framework-Quartz
+pyobjc-framework-Cocoa
+pyobjc-framework-ApplicationServices
